@@ -66,6 +66,7 @@ Stage 1 (billing), each checkable:
 
 - Daily digest without duplicates, from all sources.
 - Filter on stack and location.
+- Subscription status page with live updates (SSE) after the webhook: the user pays in Checkout and sees the status switch to `active` without reloading.
 - Source of alerts (mailbox, forwarding or scanning boards directly): see Open questions.
 
 ## Non-functional requirements
