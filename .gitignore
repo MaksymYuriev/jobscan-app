@@ -1,0 +1,12 @@
+# Obsidian vault config (docs/ is opened as a vault)
+docs/.obsidian/
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local env files: secrets come from 1Password
+.env*
+
+# OS
+.DS_Store
