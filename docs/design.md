@@ -87,3 +87,4 @@ Stage 1 (billing), each checkable:
 4. **Hosting** and its monthly cost limit: separate ADR before deploy.
 5. **Subscription price** (for example $10 a month).
 6. **Source of alerts** for the digest (stage 2): reading the mailbox (Gmail read scopes are likely restricted and need Google verification; unverified), a forwarding filter to a per-user inbound address, or scanning job boards directly.
+7. **Adaptive Pricing:** on 2026-12-12 the sandbox Checkout showed the $10 price as UAH 471.24 with a UAH/USD switch, which conflicts with the non-goal "currencies other than USD". Stripe likely converts to the buyer's local currency by default; `adaptive_pricing` exists in `SessionCreateParams` (stripe 23.3.0). Decide whether to turn it off per session or in Dashboard settings; the default and the reason it was on are unverified.
